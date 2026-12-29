@@ -1,0 +1,8 @@
+# Copyright (c) 2026 Siemens Healthineers AG
+# SPDX-License-Identifier: GPL-3.0-or-later
+
+# Editor settings and caches
+.vscode/
+
+# Activity recordings from the Docker container
+/hospital_logs/

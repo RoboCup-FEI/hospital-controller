@@ -1,0 +1,10 @@
+# Copyright (c) 2026 Siemens Healthineers AG
+# SPDX-License-Identifier: GPL-3.0-or-later
+
+# Send only what the Dockerfile copies.
+*
+!src
+!LICENSE
+!NOTICE
+!THIRD_PARTY_LICENSES.md
+**/__pycache__
